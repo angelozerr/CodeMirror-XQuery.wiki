@@ -1,16 +1,16 @@
 CodeMirror-XQuery supports completion for XQuery with several context :
 
-# completion with variables 
+# Completion with variables 
 
 Completion works with global (declare variable) and local (let) variables :
 
-![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVariableLet.png)
+![Completion Variable Let](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVariableLet.png)
 
 Completion works with parameters function: 
 
-![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctionParams.png)
+![Completion Function Params](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctionParams.png)
 
-# completion with declared functions
+# Completion with declared functions
 
 b) completion with declared function (local functions).
 
