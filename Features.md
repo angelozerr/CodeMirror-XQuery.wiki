@@ -16,6 +16,8 @@
 
 ## Close brackets
 
+When  character '(' is typed, it is closed with ')' character (same behaviour for '{' and '[') : 
+
 ![Close Brackets](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CloseBrackets.png)
 
 ## Completion (Hint)
