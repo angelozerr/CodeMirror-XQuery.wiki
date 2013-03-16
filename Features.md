@@ -1,13 +1,17 @@
-= Syntax Coloring =
+# Features
 
-= Syntax Error (Lint) =
+## Syntax Coloring
 
-= Match brackets =
+## Syntax Error (Lint)
 
-= Close brackets =
+### Status Lint
 
-= Completion (Hint) =
+## Match brackets
 
-= Folding =
+## Close brackets
+
+## Completion (Hint)
+
+## Folding
 
 TODO
