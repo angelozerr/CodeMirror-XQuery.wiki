@@ -2,15 +2,25 @@
 
 ## Syntax Coloring
 
+![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxColoring.png)
+
 ## Syntax Error (Lint)
+
+![Syntax Error](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError.png)
 
 ### Status Lint
 
 ## Match brackets
 
+![Match Brackets](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/MatchBrackets.png)
+
 ## Close brackets
 
+![Close Brackets](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CloseBrackets.png)
+
 ## Completion (Hint)
+
+![Completion Var Locale](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVarLocale.png)
 
 ## Folding
 
