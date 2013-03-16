@@ -4,6 +4,10 @@ CodeMirror-XQuery supports completion for XQuery:
 
 variables can be declared by let, variable, for, and parameters of function.
 
+![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVariableLet.png)
+
+![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctionParams.png)
+
 Ex:
 let $a := ()
 let $b := ()
