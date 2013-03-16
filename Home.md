@@ -1,1 +1,1 @@
-Welcome to the CodeMirror-XQuery wiki!
+Please read [Home site](https://github.com/angelozerr/codemirror-xquery) and [Wiki Pages](https://github.com/angelozerr/codemirror-xquery/wiki/_pages).
