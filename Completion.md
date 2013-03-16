@@ -1,23 +1,17 @@
-CodeMirror-XQuery supports completion for XQuery:
+CodeMirror-XQuery supports completion for XQuery with several context :
 
 # completion with variables 
 
-variables can be declared by let, variable, for, and parameters of function.
+Completion works with global (declare variable) and local (let) variables :
 
 ![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVariableLet.png)
 
+Completion works with parameters function: 
+
 ![Syntax Coloring](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctionParams.png)
 
-Ex:
-let $a := ()
-let $b := ()
+# completion with declared functions
 
-(here Ctrl+Space displays $a, $b)
-The completion displays type too. Ex:
-
-declare function ns:f($a as xs:string, $b as xs:int) {
-
-(here Ctrl+Space displays $a - xs:string, $b - xs:int)
 b) completion with declared function (local functions).
 
 declare function ns:f($a as xs:string, $b as xs:int) {
