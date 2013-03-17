@@ -27,8 +27,26 @@ In XQuery you can have default module (like fn:*) and you not need to import it.
 ![Completion Default Module Prefix](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionDefaultModulePrefix.png)
 
 To manage that, you register the module with a prefix (and functions) like this :
+  	  	
+	CodeMirror.defineXQueryModule({
+	  "prefix" : "map",
+	  "namespace" : "http://marklogic.com/xdmp/map",
+	  "functions" : [ {
+	    "name" : "clear",
+	    "as" : "empty-sequence()",
+	    "params" : [ {
+	      "name" : "map",
+	      "as" : "map:map"
+	    } ]
+	  }, 
+	...  
+	   ]
+	});
 
-CodeMirror.defineXQueryModule({"prefix":"xdmp","namespace":"http://marklogic.com/xdmp","functions":[...
+
+CodeMirror.defineXQueryModule({"prefix":"xdmp",
+"namespace":"http://marklogic.com/xdmp","functions":[...
+
 If you don't declare prefix, you must to use import module to use it.
 
 # completion with functions of imported/default modules
