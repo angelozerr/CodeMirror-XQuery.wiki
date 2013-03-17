@@ -8,7 +8,7 @@ When errors occurs, they appear like this :
 
 ![SyntaxError1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError1.png)
 
-To know the detail of the error, go on the error gutter and tooltipappears with the error message : 
+To know the detail of the error, go on the error gutter and tooltip appears with the error message : 
 
 ![SyntaxError2](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError2.png)
 
