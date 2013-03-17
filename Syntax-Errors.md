@@ -12,7 +12,11 @@ To know the detail of the error, go on the error gutter and tooltipappears with 
 
 ![SyntaxError2](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError2.png)
 
+CodeMirror-XQuery hosts the statusline addon to display the number of errors. If you click on this status, it select the code where there is the first error : 
+
 ![SyntaxError3](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError3.png)
+
+When there are none errors, status displays a green icon : 
 
 ![SyntaxError4](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError4.png)
 
