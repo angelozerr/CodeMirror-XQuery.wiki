@@ -12,17 +12,16 @@ Completion works with parameters function:
 
 # Completion with declared functions
 
-b) completion with declared function (local functions).
+Completion works with declared functions :
 
-declare function ns:f($a as xs:string, $b as xs:int) {
-}
+![Completion Variable Let](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctions.png)
 
-(here Ctrl+Space displays ns:f($a as xs:string, $b as xs:int))
-c) completion with imported modules
+# completion with imported prefix of modules
 
 import module namespace user = "http://marklogic.com/plugins/security/user" at "../models/user-model.xqy";
 
 (here Ctrl+Space displays user - http://marklogic.com/plugins/security/user)
+
 d) completion with default modules
 
 In XQuery you can have default module (like fn:*) an dyou not need to import it. For instance in the Marklogic you have default xdmp map modules.
