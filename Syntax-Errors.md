@@ -2,6 +2,8 @@
 
 ## Features
 
+![SyntaxError1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError1.png)
+
 ## How it works?
 
 Because it exists a lot of XQuery processor which implements XQuery by adding some build-in, the syntax errors must to do on server side with the well XQuery processor implmentation.
