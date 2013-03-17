@@ -43,10 +43,6 @@ To manage that, you register the module with a prefix (and functions) like this 
 	   ]
 	});
 
-
-CodeMirror.defineXQueryModule({"prefix":"xdmp",
-"namespace":"http://marklogic.com/xdmp","functions":[...
-
 If you don't declare prefix, you must to use import module to use it.
 
 # completion with functions of imported/default modules
