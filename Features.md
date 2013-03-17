@@ -24,6 +24,8 @@ When  character '(' is typed, it is closed with ')' character (same behaviour fo
 
 ![Completion Var Locale](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionVarLocale.png)
 
+See [Completion](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion) section for more information.
+
 ## Folding
 
 TODO
