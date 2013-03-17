@@ -14,29 +14,30 @@ Completion works with parameters function:
 
 Completion works with declared functions :
 
-![Completion Variable Let](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctions.png)
+![Completion Functions](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionFunctions.png)
 
-# completion with imported prefix of modules
+# completion with imported modules prefix
 
-import module namespace user = "http://marklogic.com/plugins/security/user" at "../models/user-model.xqy";
+![Completion Imported Module Prefix](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionImportedModulePrefix.png)
 
-(here Ctrl+Space displays user - http://marklogic.com/plugins/security/user)
+# completion with default modules prefix
 
-d) completion with default modules
+In XQuery you can have default module (like fn:*) and you not need to import it. For instance in the Marklogic you have default xdmp map modules. So in the demo if you do Ctrl+Space, it displays xdmp, and map:
 
-In XQuery you can have default module (like fn:*) an dyou not need to import it. For instance in the Marklogic you have default xdmp map modules.
-So if you do Ctrl+Space, it displays xdmp, and map
+![Completion Default Module Prefix](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionDefaultModulePrefix.png)
 
 To manage that, you register the module with a prefix (and functions) like this :
 
 CodeMirror.defineXQueryModule({"prefix":"xdmp","namespace":"http://marklogic.com/xdmp","functions":[...
 If you don't declare prefix, you must to use import module to use it.
 
-e) completion with functions of imported/default modules
+# completion with functions of imported/default modules
 
-if you do xdmp:, the completion displays the function of the module.
+if you type map: the completion displays the function of the module :
 
-f) completion with namespace.
+![Completion Module Functions](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionModuleFunctions.png)
+
+# completion with namespace.
 
 if you do (not in this demo) Ctrl+Space after import module namespace user = "
 it displays list of namespace which comes from modules registered CodeMirror.defineXQueryModule (without prefix).
