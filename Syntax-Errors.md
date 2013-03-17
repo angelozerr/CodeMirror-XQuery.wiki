@@ -4,6 +4,12 @@
 
 ![SyntaxError1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError1.png)
 
+![SyntaxError2](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError2.png)
+
+![SyntaxError3](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError3.png)
+
+![SyntaxError4](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/SyntaxError4.png)
+
 ## How it works?
 
 Because it exists a lot of XQuery processor which implements XQuery by adding some build-in, the syntax errors must to do on server side with the well XQuery processor implmentation.
