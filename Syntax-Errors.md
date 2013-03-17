@@ -1,1 +1,7 @@
 # Syntax Errors
+
+Because it exists a lot of XQuery processor which implements XQuery by adding some build-in, the syntax errors must to do on server side with the well XQuery processor implmentation.
+
+For instance, the demo uses Saxon to compile the XQuery content comming from the editor and returns a JSON array with the errors. Each time you type content in the editor, an Ajax request is created (with timeout) to collect from the server side the errors.
+
+So the XML Databases ([MarkLogic](http://www.marklogic.com/), [Zorba](http://www.zorba-xquery.com/), etc) which wish to implement the syntax errors, must create a service which parsean xquery and returns a JSON array with the errors.
