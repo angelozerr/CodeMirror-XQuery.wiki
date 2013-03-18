@@ -1,4 +1,4 @@
-CodeMirror-XQuery supports completion for XQuery with several context :
+CodeMirror provides the [hint feature](http://codemirror.net/demo/complete.html) to manage completion in the editor. CodeMirror-XQuery uses this feature to support completion for XQuery in several context :
 
 # Completion with variables 
 
