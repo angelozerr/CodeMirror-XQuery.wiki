@@ -2,7 +2,7 @@
 
 ## Features
 
-CodeMirror provides the [lint feature](http://codemirror.net/demo/lint.html) to display syntax errors. CodeMirror-XQuery uses this feature to implement a remoting lint (the XQuery is validatd on server side).
+CodeMirror provides the [lint feature](http://codemirror.net/demo/lint.html) to display syntax errors. CodeMirror-XQuery uses this feature to implement a remoting lint (the XQuery is validated on server side which is called with an Ajax request (jQuery)).
 
 When errors occurs, they appear like this : 
 
