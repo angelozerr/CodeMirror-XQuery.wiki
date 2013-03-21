@@ -45,7 +45,7 @@ To manage that, you register the module with a prefix (and functions) like this 
 
 If you don't declare prefix, you must to use import module to use it.
 
-# completion with functions of imported/default modules
+# Completion with functions of imported/default modules
 
 if you type map: the completion displays the function of the module :
 
