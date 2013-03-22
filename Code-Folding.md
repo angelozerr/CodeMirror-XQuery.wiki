@@ -22,6 +22,8 @@ XML tag
 
 ![Code Folding 5](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding5.png)
 
+## Code Folding on change code
+
 ![Code Folding 6](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding6.png)
 
 ![Code Folding 7](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding7.png)
