@@ -30,12 +30,20 @@ On the xquery code loading:
 
 ## Expand/Collapse code
 
+When code folding is collapsed, you can elapse it with the left pulse gutter or right widget :
+
 ![Code Folding 4](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding4.png)
+
+Once the code folding is elapsed, the pulse changes and  you can re-collapse it :
 
 ![Code Folding 5](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding5.png)
 
 ## Code Folding on change code
 
+Code Folding works too when code editor changes. If you starts writing comments (with '(:'), the left pulse gutter appears :
+
 ![Code Folding 6](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding6.png)
+
+If you remove starts of comments, the pulse disappears :
 
 ![Code Folding 7](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding7.png)
