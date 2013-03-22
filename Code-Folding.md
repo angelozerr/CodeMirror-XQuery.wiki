@@ -2,7 +2,7 @@
 
 CodeMirror-XQuery provides the [addon/fold/autofolding.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/fold/autofolding.js) which folds the code according a configuration (which depends of the mode (xquery, javascript, etc...) and fold type (comments, brace, xml tags, indent, etc).
 
-You can play with folding with the [online demo](http://codemirror-java.opensagres.cloudbees.net/xquery.html).
+You can play with XQuery folding with the [online demo](http://codemirror-java.opensagres.cloudbees.net/xquery.html).
 
 The [addon/fold/auofolding-xquery.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/fold/autofolding-xquery.js) configure the folding like this:
 
