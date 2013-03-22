@@ -2,12 +2,15 @@
 
 CodeMirror-XQuery provides the [addon/fold/auofolding.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/fold/autofolding.js) which folds the code according a configuration (which depends of the mode (xquery, javascript, etc...) and fold type (comments, brace, xml tags, indent, etc).
 
+You can play with folding with the [online demo](http://codemirror-java.opensagres.cloudbees.net/xquery.html).
+
 The [addon/fold/auofolding-xquery.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/fold/autofolding-xquery.js) configure the folding like this:
 
  * comments (starts with '(:' and ends with) are folded. On the xquery code loading, comments folding are collapsed.
- * brace ('{' and '}') are folded. On the xquery code loading, brace folding are ellapsed.
+ * brace ('{' and '}') are folded. On the xquery code loading, brace folding are elapsed.
+ * xml tags are folded. On the xquery code loading, xml tags folding are elapsed.
 
-It's very easy to create your own configuration to manage other mode (javascript, xml, etc).
+So, it's very easy to create your own configuration to manage other mode (javascript, xml, etc).
 
 ## Code Folding on the load
 
@@ -17,11 +20,11 @@ On the xquery code loading:
 
 ![Code Folding 1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding1.png)
 
- * brace ('{' and '}') folding are ellapsed:
+ * brace ('{' and '}') folding are elapsed:
 
 ![Code Folding 2](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding2.png)
 
-XML tag
+ * xml tags folding are elapsed:
 
 ![Code Folding 3](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding3.png)
 
