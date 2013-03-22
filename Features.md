@@ -26,6 +26,8 @@ When  character '(' is typed, it is closed with ')' character (same behaviour fo
 
 See [Completion](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion) section for more information.
 
-## Folding
+## Code Folding
 
-TODO
+![Code Folding 1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CodeFolding1.png)
+
+See [Code Folding](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Code-Folding) section for more information.
