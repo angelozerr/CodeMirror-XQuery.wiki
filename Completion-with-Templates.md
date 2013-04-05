@@ -10,7 +10,7 @@ The [addon/hint/xquery/xquery-templates.js](https://github.com/angelozerr/CodeMi
 		"template" : "for $$${iteration_variable} in expression\nlet $$${variable} := expression\nreturn $$${iteration_variable}${cursor}"
 	}
 
-Type **flo** in the editor and **Ctrl+Space** to open the completion:
+You can play with the [XQuery demo](http://codemirror-java.opensagres.cloudbees.net/xquery.html) to test this feature. Type **flo** in the editor and **Ctrl+Space** to open the completion:
 
 ![Completion Template XQuery 1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateXQuery1.png)
 
@@ -39,6 +39,8 @@ The [addon/hint/javascript/javascript-templates.js](https://github.com/angelozer
 		"description" : "iterate over array with temporary variable",
 		"template" : "for (var ${index} = 0; ${index} < ${array}.length; ${index}++) {\nvar ${array_element} = ${array}[${index}];\n${cursor}\n}"
 	}
+
+You can play with the [Javascript demo](http://codemirror-java.opensagres.cloudbees.net/javascript.html) to test this feature. 
 
 Type **for** in the editor and **Ctrl+Space** to open the completion:
 
