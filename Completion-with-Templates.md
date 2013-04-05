@@ -1,1 +1,1 @@
-Completion with Templates
+CodeMirror XQuery provides the [addon/hint/templates-hint.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/hint/templates-hint.js) which gives you the capability to define completion template like Eclipse.
