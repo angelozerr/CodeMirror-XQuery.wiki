@@ -14,3 +14,12 @@ CodeMirror XQuery provides the [addon/hint/templates-hint.js](https://github.com
 
 # Javascript Template Completion Sample
 
+![Completion Template Javascript 1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateJS1.png)
+
+![Completion Template Javascript 2](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateJS2.png)
+
+![Completion Template Javascript 3](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateJS3.png)
+
+![Completion Template Javascript 4](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateJS4.png)
+
+![Completion Template Javascript 5](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateJS5.png)
