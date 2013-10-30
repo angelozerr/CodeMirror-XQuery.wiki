@@ -10,7 +10,7 @@ The [addon/hint/xquery-templates.js](https://github.com/angelozerr/CodeMirror-XQ
 		"template" : "for $$${iteration_variable} in expression\nlet $$${variable} := expression\nreturn $$${iteration_variable}${cursor}"
 	}
 
-You can play with the [XQuery demo](http://codemirror-java.opensagres.cloudbees.net/xquery.html) to test this feature. Type **flo** in the editor and **Ctrl+Space** to open the completion:
+You can play with the [XQuery demo](http://codemirror-java.opensagres.eu.cloudbees.net/xquery.html) to test this feature. Type **flo** in the editor and **Ctrl+Space** to open the completion:
 
 ![Completion Template XQuery 1](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionTemplateXQuery1.png)
 
