@@ -32,7 +32,7 @@ To quit the template mode, use **Esc** or type any code in the editor :
 
 # Javascript Template Completion Sample
 
-The [addon/hint/javascript/javascript-templates.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/hint/javascript/javascript-templates.js) addon provides some usefull Javascript templates. In this sample we wish generates quickly a for snippet with the following template : 
+The [codemirror-javascript/addon/hint/javascript/javascript-templates.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-javascript/addon/hint/javascript/javascript-templates.js) addon provides some usefull Javascript templates. In this sample we wish generates quickly a for snippet with the following template : 
 
 	{
 		"name" : "for",
