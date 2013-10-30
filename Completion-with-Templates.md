@@ -2,7 +2,7 @@ CodeMirror XQuery provides the [addon/hint/templates-hint.js](https://github.com
 
 # XQuery Template Completion Sample
 
-The [addon/hint/xquery/xquery-templates.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/hint/xquery/xquery-templates.js) addon provides some usefull XQuery templates. In this sample we wish generates quickly a flowr snippet with the following template : 
+The [addon/hint/xquery-templates.js](https://github.com/angelozerr/CodeMirror-XQuery/blob/master/codemirror-xquery/addon/hint/xquery-templates.js) addon provides some usefull XQuery templates. In this sample we wish generates quickly a flowr snippet with the following template : 
 
 	{
 		"name" : "flowr",
