@@ -40,7 +40,7 @@ The [codemirror-javascript/addon/hint/javascript/javascript-templates.js](https:
 		"template" : "for (var ${index} = 0; ${index} < ${array}.length; ${index}++) {\nvar ${array_element} = ${array}[${index}];\n${cursor}\n}"
 	}
 
-You can play with the [Javascript demo](http://codemirror-java.opensagres.cloudbees.net/javascript.html) to test this feature. 
+You can play with the [Javascript demo](http://codemirror-java.opensagres.eu.cloudbees.net/javascript.html) to test this feature. 
 
 Type **for** in the editor and **Ctrl+Space** to open the completion:
 
