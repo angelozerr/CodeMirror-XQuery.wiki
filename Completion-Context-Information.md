@@ -13,7 +13,7 @@ and XQuery template :
 
 ![Completion Context Info XQuery Template](https://github.com/angelozerr/CodeMirror-XQuery/wiki/images/CompletionContextInfoXQueryTemplate.png)
 
-You can play with the [XQuery online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java//xquery.html) to see this feature in action.
+You can play with the [XQuery online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/xquery.html) to see this feature in action.
 
 Here a screenshot about description of HTML element : 
 
